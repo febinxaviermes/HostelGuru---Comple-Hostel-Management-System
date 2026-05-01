@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .group { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .node { font: 600 16px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 12; ry: 12; }
+      .groupbox { fill: #eef2ff; stroke: #64748b; stroke-width: 2; rx: 16; ry: 16; }
+      .arrow { stroke: #334155; stroke-width: 2.5; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="800" y="55" text-anchor="middle" class="title">Hostel Management System - Functional Diagram</text>
+
+  <!-- Users -->
+  <rect x="40" y="110" width="290" height="760" class="groupbox"/>
+  <text x="185" y="145" text-anchor="middle" class="group">Users</text>
+
+  <rect x="80" y="180" width="210" height="70" class="box"/>
+  <text x="185" y="222" text-anchor="middle" class="node">Admin</text>
+
+  <rect x="80" y="275" width="210" height="70" class="box"/>
+  <text x="185" y="317" text-anchor="middle" class="node">Warden</text>
+
+  <rect x="80" y="370" width="210" height="70" class="box"/>
+  <text x="185" y="412" text-anchor="middle" class="node">Matron</text>
+
+  <rect x="80" y="465" width="210" height="70" class="box"/>
+  <text x="185" y="507" text-anchor="middle" class="node">Staff</text>
+
+  <rect x="80" y="560" width="210" height="70" class="box"/>
+  <text x="185" y="602" text-anchor="middle" class="node">Inmate / Student</text>
+
+  <!-- Core Modules -->
+  <rect x="390" y="110" width="390" height="400" class="groupbox"/>
+  <text x="585" y="145" text-anchor="middle" class="group">Core Modules</text>
+
+  <rect x="430" y="180" width="310" height="70" class="box"/>
+  <text x="585" y="222" text-anchor="middle" class="node">Accounts and Authentication</text>
+
+  <rect x="430" y="275" width="310" height="70" class="box"/>
+  <text x="585" y="317" text-anchor="middle" class="node">Hostel and Room Management</text>
+
+  <rect x="430" y="370" width="310" height="70" class="box"/>
+  <text x="585" y="412" text-anchor="middle" class="node">Inmate Management</text>
+
+  <!-- Operational Modules -->
+  <rect x="840" y="110" width="390" height="760" class="groupbox"/>
+  <text x="1035" y="145" text-anchor="middle" class="group">Operational Modules</text>
+
+  <rect x="880" y="180" width="310" height="70" class="box"/>
+  <text x="1035" y="222" text-anchor="middle" class="node">Attendance</text>
+
+  <rect x="880" y="275" width="310" height="70" class="box"/>
+  <text x="1035" y="317" text-anchor="middle" class="node">Mess Menu</text>
+
+  <rect x="880" y="370" width="310" height="70" class="box"/>
+  <text x="1035" y="412" text-anchor="middle" class="node">Complaints</text>
+
+  <rect x="880" y="465" width="310" height="70" class="box"/>
+  <text x="1035" y="507" text-anchor="middle" class="node">Announcements</text>
+
+  <rect x="880" y="560" width="310" height="70" class="box"/>
+  <text x="1035" y="602" text-anchor="middle" class="node">Rules and Regulations</text>
+
+  <!-- Financial -->
+  <rect x="390" y="540" width="390" height="165" class="groupbox"/>
+  <text x="585" y="575" text-anchor="middle" class="group">Financial Module</text>
+
+  <rect x="430" y="605" width="310" height="70" class="box"/>
+  <text x="585" y="647" text-anchor="middle" class="node">Finance and Fee Tracking</text>
+
+  <!-- Reporting -->
+  <rect x="1260" y="300" width="300" height="210" class="groupbox"/>
+  <text x="1410" y="335" text-anchor="middle" class="group">Reporting</text>
+
+  <rect x="1290" y="380" width="240" height="80" class="box"/>
+  <text x="1410" y="428" text-anchor="middle" class="node">Dashboard and Reports</text>
+
+  <!-- Arrows: users -> auth -->
+  <path d="M 290 215 C 340 215, 375 215, 430 215" class="arrow"/>
+  <path d="M 290 310 C 340 300, 375 260, 430 230" class="arrow"/>
+  <path d="M 290 405 C 340 375, 375 300, 430 240" class="arrow"/>
+  <path d="M 290 500 C 340 450, 375 340, 430 250" class="arrow"/>
+  <path d="M 290 595 C 350 500, 390 360, 430 260" class="arrow"/>
+
+  <!-- Core flow -->
+  <path d="M 585 250 L 585 275" class="arrow"/>
+  <path d="M 585 345 L 585 370" class="arrow"/>
+
+  <!-- Inmate mgmt -> operations -->
+  <path d="M 740 405 C 790 405, 825 215, 880 215" class="arrow"/>
+  <path d="M 740 405 C 790 405, 825 310, 880 310" class="arrow"/>
+  <path d="M 740 405 C 790 405, 825 405, 880 405" class="arrow"/>
+  <path d="M 740 405 C 790 405, 825 500, 880 500" class="arrow"/>
+  <path d="M 740 405 C 790 405, 825 595, 880 595" class="arrow"/>
+
+  <!-- Inmate mgmt -> finance -->
+  <path d="M 585 440 L 585 605" class="arrow"/>
+
+  <!-- To reporting -->
+  <path d="M 1190 215 C 1240 215, 1260 360, 1290 410" class="arrow"/>
+  <path d="M 1190 310 C 1240 310, 1260 375, 1290 415" class="arrow"/>
+  <path d="M 1190 405 C 1240 405, 1260 405, 1290 420" class="arrow"/>
+  <path d="M 1190 500 C 1240 500, 1260 430, 1290 425" class="arrow"/>
+  <path d="M 1190 595 C 1240 595, 1260 450, 1290 430" class="arrow"/>
+  <path d="M 740 640 C 950 640, 1120 520, 1290 435" class="arrow"/>
+  <path d="M 740 310 C 950 310, 1120 360, 1290 440" class="arrow"/>
+</svg>
